@@ -1,0 +1,5 @@
+# Working notes stay local
+docs/*
+!docs/google-apps-script.js
+logs/
+.DS_Store

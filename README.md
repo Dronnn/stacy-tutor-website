@@ -33,7 +33,6 @@ teacher.png             — фото преподавателя
 резюме_*.pdf            — резюме в формате PDF
 images/                 — фоновые изображения секций
 certs/                  — сертификаты преподавателя в формате JPEG
-docs/                   — требования, контент, идеи, Apps Script код
 docs/google-apps-script.js — код API отзывов (для Google Apps Script)
 archive/                — архивные варианты дизайна (warm, bold, zen)
 wrangler.jsonc          — конфигурация Cloudflare Pages
