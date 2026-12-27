@@ -1,12 +1,13 @@
 // Preview only: switches between design variants of the home page.
 (function () {
-  var NAMES = ['Как сейчас', 'Светлый', 'Тетрадь', 'Плитки', 'Доска'];
+  var NAMES = ['Как сейчас', 'Светлый', 'Тетрадь', 'Плитки', 'Доска', 'Афиша', 'Орбита', 'Переписка', 'Письмо', 'Рабочий стол'];
   var root = document.documentElement;
   var q = parseInt(new URLSearchParams(location.search).get('d'), 10);
   var saved = 0;
   try { saved = parseInt(localStorage.getItem('design'), 10); } catch (e) {}
   var cur = q >= 1 && q <= NAMES.length ? q : (saved >= 1 && saved <= NAMES.length ? saved : 1);
-  if (cur > 1) root.setAttribute('data-design', cur);
+  if (cur > 5) root.setAttribute('data-page', cur);
+  else if (cur > 1) root.setAttribute('data-design', cur);
 
   function go(n) {
     n = (n - 1 + NAMES.length) % NAMES.length + 1;
@@ -49,20 +50,25 @@
     var b = el('div', 'design-bar');
     b.setAttribute('role', 'group');
     b.setAttribute('aria-label', 'Вариант дизайна');
-    b.appendChild(el('span', 'design-name', NAMES[cur - 1]));
+    var btn = function (cls, html, label, fn) { var x = el('button', cls, html); x.type = 'button'; x.setAttribute('aria-label', label); x.addEventListener('click', fn); b.appendChild(x); return x; };
+    var list = el('div', 'design-list');
+    list.hidden = true;
     NAMES.forEach(function (n, i) {
-      var x = el('button', i + 1 === cur ? 'on' : '', String(i + 1));
+      var x = el('button', i + 1 === cur ? 'on' : '', '<i>' + (i + 1) + '</i>' + n);
       x.type = 'button';
-      x.title = n;
-      x.setAttribute('aria-label', 'Дизайн ' + (i + 1) + ': ' + n);
       x.addEventListener('click', function () { go(i + 1); });
-      b.appendChild(x);
+      list.appendChild(x);
     });
+    btn('', '‹', 'Предыдущий дизайн', function () { go(cur - 1); });
+    var name = btn('design-name', '<i>' + cur + ' из ' + NAMES.length + '</i>' + NAMES[cur - 1], 'Открыть список дизайнов', function () { list.hidden = !list.hidden; name.setAttribute('aria-expanded', !list.hidden); });
+    btn('', '›', 'Следующий дизайн', function () { go(cur + 1); });
+    b.appendChild(list);
     document.body.appendChild(b);
   }
 
   document.addEventListener('DOMContentLoaded', function () {
-    if (cur > 1) transform();
+    if (cur > 5) window.V.build(cur);
+    else if (cur > 1) transform();
     if (!/[?&]nobar/.test(location.search)) bar();
   });
 })();
