@@ -28,6 +28,9 @@
 
 ```
 index.html              — основная страница
+matematika.html, informatika.html, oge-*.html, ege-informatika.html — страницы направлений
+css/pages.css           — стили страниц направлений
+sitemap.xml, robots.txt, _headers, 404.html — служебные файлы для поисковиков и хостинга
 resume-1page.html       — онлайн-резюме (1 страница A4, для печати в PDF)
 teacher.png             — фото преподавателя
 резюме_*.pdf            — резюме в формате PDF

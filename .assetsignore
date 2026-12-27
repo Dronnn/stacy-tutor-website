@@ -9,3 +9,9 @@ README.md
 docs
 logs
 archive
+.claude
+tasks
+# Originals, the site uses compressed copies
+teacher.png
+images/bg-*.jpg
+images/piggy_*

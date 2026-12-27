@@ -1,0 +1,11 @@
+/*.pdf
+  X-Robots-Tag: noindex
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/certs/*
+  Cache-Control: public, max-age=604800
+
+/photo-galery/*
+  Cache-Control: public, max-age=604800
