@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" class="design-light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -2475,6 +2475,7 @@ body::before {
   .trial-card { padding: 40px 24px; }
 }
 </style>
+<link rel="stylesheet" href="/css/design.css">
 </head>
 <body>
 
@@ -2542,6 +2543,22 @@ body::before {
     <div class="geo-dot"></div>
   </div>
   <div class="hero-content">
+    <div class="hero-text">
+      <h1><span class="hero-name"><span class="name-first">Анастасия Викторовна</span> <span class="name-last">Майер</span></span> <span class="hero-title">Репетитор по математике и информатике, 1–11 класс</span></h1>
+      <div class="hero-experience">
+        <span class="hero-experience-dot"></span>
+        Действующий учитель с опытом более 25 лет
+      </div>
+      <p class="hero-promise">Помогу закрыть пробелы в математике, освоить программирование и подготовиться к ВПР, ОГЭ и ЕГЭ. Объясняю просто и на понятных примерах.</p>
+      <div class="hero-countries">
+        <span class="hero-countries-flags">&#127479;&#127482; &#127462;&#127474; &#127472;&#127487; &#127472;&#127468;</span>
+        <span>Ученики из России, Армении, Казахстана, Кыргызстана и других стран</span>
+      </div>
+      <div class="hero-cta">
+        <a href="#contact-form" class="btn-primary">Записаться на пробный урок</a>
+      </div>
+      <p class="hero-note">Бесплатно, 30 минут. Онлайн, один на один</p>
+    </div>
     <div class="hero-photo">
       <div class="hero-photo-border"></div>
       <div class="hero-photo-inner">
@@ -2549,39 +2566,51 @@ body::before {
         <img src="teacher.jpg" width="640" height="861" fetchpriority="high" alt="Анастасия Викторовна Майер, репетитор по математике и информатике" onerror="this.style.display='none'">
       </div>
     </div>
-    <h1><span class="hero-name"><span class="name-first">Анастасия Викторовна</span> <span class="name-last">Майер</span></span> <span class="hero-title">Репетитор по математике и информатике, 1–11 класс</span></h1>
-    <div class="hero-experience">
-      <span class="hero-experience-dot"></span>
-      Действующий учитель с опытом более 25 лет
-    </div>
-    <p class="hero-promise">Помогу закрыть пробелы в математике, освоить программирование и подготовиться к ВПР, ОГЭ и ЕГЭ. Объясняю просто и на понятных примерах.</p>
-    <div class="hero-countries">
-      <span class="hero-countries-flags">&#127479;&#127482; &#127462;&#127474; &#127472;&#127487; &#127472;&#127468;</span>
-      <span>Ученики из России, Армении, Казахстана, Кыргызстана и других стран</span>
-    </div>
-    <div class="hero-cta">
-      <a href="#contact-form" class="btn-primary">Записаться на пробный урок</a>
-    </div>
   </div>
   <a class="hero-scroll" href="#audience" data-target="audience" aria-label="Scroll down">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>
   </a>
 </section>
 
-<!-- ==================== БЕСПЛАТНОЕ ПРОБНОЕ ЗАНЯТИЕ ==================== -->
-<section class="trial-section section section-bg section-bg--trial" id="trial">
+<!-- ==================== РЕЗУЛЬТАТЫ В ЦИФРАХ ==================== -->
+<section class="section section--white section-bg section-bg--stats" id="stats">
   <div class="container">
-    <div class="trial-card reveal">
-      <p class="section-eyebrow">ПЕРВЫЙ ШАГ</p>
-      <h2>Бесплатное пробное занятие</h2>
-      <p>Запишитесь на бесплатный пробный урок и узнайте:</p>
-      <ul class="trial-list">
-        <li>Какой реальный уровень знаний у вашего ребёнка</li>
-        <li>Где именно есть пробелы и почему возникают трудности</li>
-        <li>Какой план занятий подойдёт для достижения ваших целей</li>
-      </ul>
-      <p class="trial-note">За 30 минут мы познакомимся, я проведу экспресс-диагностику и дам конкретные рекомендации — даже если вы решите не продолжать занятия.</p>
-      <a href="#contact-form" class="btn-primary">Записаться на бесплатный урок</a>
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">В цифрах</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Результаты</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">За годы преподавания — опыт, который работает на каждого ученика</p></div>
+    <div class="stats-grid">
+      <div class="stat-item reveal reveal-delay-1">
+        <div class="stat-number" data-target="25" data-suffix="+">25+</div>
+        <div class="stat-label">&#128218; лет в образовании</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-2">
+        <div class="stat-number" data-target="13" data-suffix="+">13+</div>
+        <div class="stat-label">&#127891; лет репетиторства</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-3">
+        <div class="stat-number" data-target="11" data-prefix="1–" data-no-count="true">1–11</div>
+        <div class="stat-label">&#128208; классы</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-4">
+        <div class="stat-number" data-target="100" data-suffix="+">100+</div>
+        <div class="stat-label">&#128104;&#8205;&#127891; учеников</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-5">
+        <div class="stat-number" data-target="4.5" data-suffix="">4.5</div>
+        <div class="stat-label">&#128202; средний балл ОГЭ математика</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-6">
+        <div class="stat-number" data-target="4.7" data-suffix="">4.7</div>
+        <div class="stat-label">&#128187; средний балл ОГЭ информатика</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-7">
+        <div class="stat-number" data-target="81" data-suffix="">81</div>
+        <div class="stat-label">&#127942; средний балл ЕГЭ информатика</div>
+      </div>
+      <div class="stat-item reveal reveal-delay-8">
+        <div class="stat-number" data-target="4" data-suffix="+" data-no-count="true">4+</div>
+        <div class="stat-label">&#127760; страны — география учеников</div>
+      </div>
     </div>
   </div>
 </section>
@@ -2623,6 +2652,179 @@ body::before {
         <h3>Опыт и образование</h3>
         <p>Резюме преподавателя: школы, вуз, квалификация</p>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ОТЗЫВЫ ==================== -->
+<section id="reviews" class="section section--gray section-bg section-bg--reviews">
+  <div class="container">
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">ОТЗЫВЫ</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Что говорят родители и ученики</h2></div>
+  </div>
+
+  <div class="reviews-carousel-wrapper">
+    <button class="reviews-arrow reviews-arrow--left" aria-label="Предыдущий отзыв">
+      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+
+    <div class="reviews-carousel">
+      <div class="reviews-empty" id="reviewsEmpty">Загрузка отзывов...</div>
+    </div>
+
+    <button class="reviews-arrow reviews-arrow--right" aria-label="Следующий отзыв">
+      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
+    </button>
+  </div>
+
+  <div class="container">
+    <div class="review-submit-toggle">
+      <button class="review-submit-btn" id="reviewToggleBtn" aria-expanded="false">
+        <span>Оставить отзыв</span>
+        <svg viewBox="0 0 24 24" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+      </button>
+    </div>
+
+    <div class="review-form-collapse" id="reviewFormCollapse">
+      <div class="review-form-wrapper">
+        <form id="reviewForm">
+          <div class="review-form-group">
+            <label for="reviewName">Ваше имя</label>
+            <input type="text" id="reviewName" placeholder="Как к вам обращаться?" required>
+          </div>
+          <div class="review-form-group">
+            <label for="reviewWho">Кто вы</label>
+            <select id="reviewWho">
+              <option value="родитель">Родитель</option>
+              <option value="ученик">Ученик</option>
+            </select>
+          </div>
+          <div class="review-form-group">
+            <label for="reviewGrade">Класс</label>
+            <input type="text" id="reviewGrade" placeholder="Например: 7 класс">
+          </div>
+          <div class="review-form-group">
+            <label for="reviewCity">Город</label>
+            <input type="text" id="reviewCity" placeholder="Например: Москва">
+          </div>
+          <div class="review-form-group">
+            <label>Оценка</label>
+            <div class="star-rating-input">
+              <input type="radio" id="star5" name="rating" value="5" checked><label for="star5">&#9733;</label>
+              <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
+              <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
+              <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
+              <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
+            </div>
+          </div>
+          <div class="review-form-group">
+            <label for="reviewText">Ваш отзыв</label>
+            <textarea id="reviewText" rows="4" placeholder="Расскажите о вашем опыте..." required></textarea>
+          </div>
+          <div class="review-form-buttons">
+            <button type="submit" class="review-form-submit" id="reviewSubmitBtn">Отправить отзыв</button>
+            <button type="reset" class="review-form-reset">Очистить</button>
+          </div>
+        </form>
+        <div class="review-form-success" id="reviewFormSuccess" style="display:none;">
+          Спасибо за ваш отзыв!<br>Он появится на сайте после проверки.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== КАК ПРОХОДЯТ ЗАНЯТИЯ ==================== -->
+<section class="section section--white section-bg section-bg--steps" id="steps">
+  <div class="container">
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Процесс</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Как проходят занятия</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Три простых шага от знакомства до результата</p></div>
+    <div class="steps-container">
+      <div class="card step-card reveal reveal-delay-1">
+        <div class="step-number">1</div>
+        <h3>Знакомство и диагностика</h3>
+        <p>На первом занятии определяю уровень подготовки ребёнка: что знает твёрдо, где пробелы, что вызывает трудности. Это бесплатно и ни к чему не обязывает.</p>
+      </div>
+      <div class="card step-card reveal reveal-delay-2">
+        <div class="step-number">2</div>
+        <h3>Индивидуальный план</h3>
+        <p>Составляю программу под конкретного ученика: по его учебнику, с учётом его целей — подтянуть оценки, подготовиться к ВПР, сдать ОГЭ.</p>
+      </div>
+      <div class="card step-card reveal reveal-delay-3">
+        <div class="step-number">3</div>
+        <h3>Занятия, домашка, контроль</h3>
+        <p>Регулярные уроки с разбором ошибок. Даю домашние задания для закрепления. Отслеживаю прогресс и корректирую план по ходу обучения.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== О ПРЕПОДАВАТЕЛЕ ==================== -->
+<section class="section section--gray section-bg section-bg--about" id="about">
+  <div class="container">
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Обо мне</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">О преподавателе</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Анастасия Викторовна Майер — математик, информатик, педагог, наставник</p></div>
+    <div class="about-grid">
+      <div class="about-photo-wrap reveal">
+        <div class="about-photo">
+          <div class="about-photo-border"></div>
+          <div class="about-photo-inner">
+            <div class="photo-initials-fallback">АМ</div>
+            <img src="teacher.jpg" width="640" height="861" loading="lazy" alt="Анастасия Викторовна Майер, учитель математики и информатики" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+      <div class="about-text about-text-backdrop reveal reveal-delay-1">
+        <p>Меня зовут Анастасия Викторовна Майер. Я преподаю математику и информатику больше 25 лет — в школе, в образовательных центрах и как частный репетитор. Информатику преподаю с 1999 года — больше 25 лет опыта. Владею Python, Pascal, основами робототехники. Веду системную подготовку к ОГЭ и ЕГЭ по обоим предметам. Живу в Ереване (Армения), работаю онлайн с русскоязычными учениками из России, Армении, Казахстана, Кыргызстана и других стран СНГ.</p>
+
+        <div class="about-label">Образование</div>
+        <p>Красноярский государственный педагогический университет им.&nbsp;В.П.&nbsp;Астафьева, факультет математики и информатики, специальность — учитель информатики и экономики. Преподаватель первой категории.</p>
+
+        <div class="about-label">Опыт работы</div>
+        <ul class="about-list">
+          <li>Учитель математики 3–9 классов в образовательном центре «Перспектива» (Ереван)</li>
+          <li>Учитель математики в Eureka School (Ереван)</li>
+          <li>13 лет учитель информатики и математики в общеобразовательной школе (Краснодарский край)</li>
+          <li>Ассистент кафедры «Методика преподавания информатики» в педагогическом университете</li>
+          <li>Тренер GPT для образовательной платформы Яндекс — разработка интерактивных заданий по математике и информатике</li>
+        </ul>
+
+        <div class="about-label">Подход</div>
+        <p>Я не заставляю зубрить формулы. Сначала разбираемся, почему это работает, — и тогда ребёнок запоминает надолго. В информатике делаю упор на практику: реальные задачи, написание кода, алгоритмическое мышление. Каждому ученику — свой темп и свой подход.</p>
+
+        <div class="about-label">Достижения</div>
+        <ul class="about-list">
+          <li>Призёр муниципального этапа краевого конкурса «Учитель года Кубани» (2015 и 2017)</li>
+          <li>Участник робототехнических фестивалей «РобоФест-Кубань» и «РобоФест-Сочи» — подготовка учеников к соревнованиям по робототехнике</li>
+          <li>Участник краевого образовательного форума «Инновационный поиск»</li>
+          <li>Сертификаты в области робототехнического образования и преподавания информатики</li>
+        </ul>
+
+        <div class="resume-buttons">
+          <a href="резюме_Майер_Анастасия_Викторовна_2025.pdf" target="_blank" class="resume-link">📄 Скачать резюме (PDF)</a>
+          <a href="/resume-1page" target="_blank" class="resume-link">🌐 Резюме онлайн</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== БЕСПЛАТНОЕ ПРОБНОЕ ЗАНЯТИЕ ==================== -->
+<section class="trial-section section section-bg section-bg--trial" id="trial">
+  <div class="container">
+    <div class="trial-card reveal">
+      <p class="section-eyebrow">ПЕРВЫЙ ШАГ</p>
+      <h2>Бесплатное пробное занятие</h2>
+      <p>Запишитесь на бесплатный пробный урок и узнайте:</p>
+      <ul class="trial-list">
+        <li>Какой реальный уровень знаний у вашего ребёнка</li>
+        <li>Где именно есть пробелы и почему возникают трудности</li>
+        <li>Какой план занятий подойдёт для достижения ваших целей</li>
+      </ul>
+      <p class="trial-note">За 30 минут мы познакомимся, я проведу экспресс-диагностику и дам конкретные рекомендации — даже если вы решите не продолжать занятия.</p>
+      <a href="#contact-form" class="btn-primary">Записаться на бесплатный урок</a>
     </div>
   </div>
 </section>
@@ -2701,96 +2903,268 @@ body::before {
   </div>
 </section>
 
-<!-- ==================== РЕЗУЛЬТАТЫ В ЦИФРАХ ==================== -->
-<section class="section section--white section-bg section-bg--stats" id="stats">
+<!-- ==================== ПРОГРАММЫ ОБУЧЕНИЯ ==================== -->
+<section class="section section--white section-bg section-bg--programs" id="programs">
   <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">В цифрах</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Результаты</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">За годы преподавания — опыт, который работает на каждого ученика</p></div>
-    <div class="stats-grid">
-      <div class="stat-item reveal reveal-delay-1">
-        <div class="stat-number" data-target="25" data-suffix="+">25+</div>
-        <div class="stat-label">&#128218; лет в образовании</div>
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Программы</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Программы обучения</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Выберите направление — программа адаптируется под уровень и цели каждого ученика</p></div>
+    <div class="programs-list">
+      <div class="program-item reveal reveal-delay-1">
+        <button class="program-question" aria-expanded="false">
+          <span>Математика 1–4 класс</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Счёт, таблица умножения, задачи</li>
+              <li>Работа по УМК «Школа России» и Петерсон</li>
+              <li>Развитие логического мышления</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-2">
-        <div class="stat-number" data-target="13" data-suffix="+">13+</div>
-        <div class="stat-label">&#127891; лет репетиторства</div>
+      <div class="program-item reveal reveal-delay-2">
+        <button class="program-question" aria-expanded="false">
+          <span>Математика 5–6 класс: ликвидация пробелов</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Натуральные числа и действия с ними</li>
+              <li>Дроби: обыкновенные и десятичные</li>
+              <li>Проценты и пропорции</li>
+              <li>Основы геометрии: фигуры, площади, объёмы</li>
+              <li>Текстовые задачи и логика</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-3">
-        <div class="stat-number" data-target="11" data-prefix="1–" data-no-count="true">1–11</div>
-        <div class="stat-label">&#128208; классы</div>
+      <div class="program-item reveal reveal-delay-3">
+        <button class="program-question" aria-expanded="false">
+          <span>Математика 7–9 класс: подготовка к ОГЭ</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Алгебра: уравнения, неравенства, функции</li>
+              <li>Геометрия: треугольники, окружности, доказательства</li>
+              <li>Разбор всех типов заданий ОГЭ</li>
+              <li>Пробные экзамены с разбором ошибок</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-4">
-        <div class="stat-number" data-target="100" data-suffix="+">100+</div>
-        <div class="stat-label">&#128104;&#8205;&#127891; учеников</div>
+      <div class="program-item reveal reveal-delay-4">
+        <button class="program-question" aria-expanded="false">
+          <span>Информатика: Python с нуля</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Переменные, типы данных, ввод/вывод</li>
+              <li>Условия и циклы</li>
+              <li>Списки, строки, функции</li>
+              <li>Работа с файлами</li>
+              <li>Алгоритмы и задачи ОГЭ/ЕГЭ</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-5">
-        <div class="stat-number" data-target="4.5" data-suffix="">4.5</div>
-        <div class="stat-label">&#128202; средний балл ОГЭ математика</div>
+      <div class="program-item reveal reveal-delay-5">
+        <button class="program-question" aria-expanded="false">
+          <span>Информатика: Pascal</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Основы синтаксиса</li>
+              <li>Структурное программирование</li>
+              <li>Массивы и строки</li>
+              <li>Подготовка к экзаменационным задачам</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-6">
-        <div class="stat-number" data-target="4.7" data-suffix="">4.7</div>
-        <div class="stat-label">&#128187; средний балл ОГЭ информатика</div>
+      <div class="program-item reveal reveal-delay-6">
+        <button class="program-question" aria-expanded="false">
+          <span>Информатика: подготовка к ОГЭ (9 класс)</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Информация и информационные процессы</li>
+              <li>Системы счисления</li>
+              <li>Логические выражения и таблицы истинности</li>
+              <li>Алгоритмы и исполнители</li>
+              <li>Электронные таблицы</li>
+              <li>Базы данных</li>
+              <li>Программирование на Python/Pascal</li>
+              <li>Разбор всех 16 заданий ОГЭ по информатике</li>
+              <li>Пробные экзамены с детальным разбором</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-7">
-        <div class="stat-number" data-target="81" data-suffix="">81</div>
-        <div class="stat-label">&#127942; средний балл ЕГЭ информатика</div>
+      <div class="program-item reveal reveal-delay-7">
+        <button class="program-question" aria-expanded="false">
+          <span>Информатика: подготовка к ЕГЭ (10–11 класс)</span>
+          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        </button>
+        <div class="program-answer">
+          <div class="program-answer-inner">
+            <ul>
+              <li>Системы счисления и кодирование информации</li>
+              <li>Логика и логические выражения</li>
+              <li>Алгоритмизация и программирование (Python)</li>
+              <li>Рекурсия и динамическое программирование</li>
+              <li>Теория игр (задания на выигрышную стратегию)</li>
+              <li>Обработка числовых последовательностей</li>
+              <li>Работа с файлами и строками</li>
+              <li>Разбор всех 27 заданий по кодификатору ФИПИ</li>
+              <li>Стратегия распределения времени на экзамене</li>
+            </ul>
+          </div>
+        </div>
       </div>
-      <div class="stat-item reveal reveal-delay-8">
-        <div class="stat-number" data-target="4" data-suffix="+" data-no-count="true">4+</div>
-        <div class="stat-label">&#127760; страны — география учеников</div>
+    </div>
+    <p class="programs-note reveal">Программа адаптируется под уровень и цели каждого ученика.</p>
+  </div>
+</section>
+
+<!-- ==================== МЕТОДИКА ==================== -->
+<section class="section section--gray section-bg section-bg--method" id="method">
+  <div class="container">
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Подход</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Методика</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Проверенный подход, основанный на понимании, а не зубрёжке</p></div>
+    <div class="methods-grid">
+      <div class="card method-card reveal reveal-delay-1">
+        <div class="method-icon"><span>&#128269;</span></div>
+        <div>
+          <h4>Диагностика на старте</h4>
+          <p>Определяю точный уровень, нахожу пробелы</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-2">
+        <div class="method-icon"><span>&#128221;</span></div>
+        <div>
+          <h4>Индивидуальная программа</h4>
+          <p>Не шаблон, а план под конкретного ребёнка</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-3">
+        <div class="method-icon"><span>&#128161;</span></div>
+        <div>
+          <h4>Понимание, не зубрёжка</h4>
+          <p>Объясняю логику, а не заставляю запоминать</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-4">
+        <div class="method-icon"><span>&#129504;</span></div>
+        <div>
+          <h4>Развитие критического мышления</h4>
+          <p>Учу анализировать условие, выдвигать гипотезы и обосновывать решение, а не просто угадывать ответ</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-5">
+        <div class="method-icon"><span>&#9989;</span></div>
+        <div>
+          <h4>Регулярные мини-проверки</h4>
+          <p>Короткие тесты, чтобы видеть, что усвоено</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-6">
+        <div class="method-icon"><span>&#128200;</span></div>
+        <div>
+          <h4>Разбор ошибок</h4>
+          <p>Каждая ошибка становится точкой роста</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-7">
+        <div class="method-icon"><span>&#128218;</span></div>
+        <div>
+          <h4>Работа по школьным УМК</h4>
+          <p>Петерсон, Виленкин, Макарычев, Атанасян — ребёнок глубже понимает свою программу</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-8">
+        <div class="method-icon"><span>&#129513;</span></div>
+        <div>
+          <h4>Системно-деятельностный подход</h4>
+          <p>Ребёнок не получает готовое правило, а открывает его через вопросы, задачи и практическую работу</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-9">
+        <div class="method-icon"><span>&#129302;</span></div>
+        <div>
+          <h4>Современные технологии</h4>
+          <p>Использую интерактивные инструменты, онлайн-тренажёры и практические задачи. Опыт разработки образовательного контента для Яндекса.</p>
+        </div>
+      </div>
+      <div class="card method-card reveal reveal-delay-10">
+        <div class="method-icon"><span>&#128161;</span></div>
+        <div>
+          <h4>Практика с первого урока</h4>
+          <p>В информатике теория без практики бесполезна. С первого занятия ученик пишет код, запускает программы, видит результат. Разбираем задачи от простых к сложным — каждый шаг понятен.</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ==================== О ПРЕПОДАВАТЕЛЕ ==================== -->
-<section class="section section--gray section-bg section-bg--about" id="about">
+<!-- ==================== РОДИТЕЛЯМ ==================== -->
+<section class="section section--gray section-bg section-bg--parents" id="parents">
   <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Обо мне</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">О преподавателе</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Анастасия Викторовна Майер — математик, информатик, педагог, наставник</p></div>
-    <div class="about-grid">
-      <div class="about-photo-wrap reveal">
-        <div class="about-photo">
-          <div class="about-photo-border"></div>
-          <div class="about-photo-inner">
-            <div class="photo-initials-fallback">АМ</div>
-            <img src="teacher.jpg" width="640" height="861" loading="lazy" alt="Анастасия Викторовна Майер, учитель математики и информатики" onerror="this.style.display='none'">
-          </div>
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Для родителей</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Родителям</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Как я работаю с вами и вашим ребёнком</p></div>
+    <div class="parents-grid">
+      <div class="card parent-card reveal reveal-delay-1">
+        <div class="parent-icon"><span>&#128203;</span></div>
+        <div>
+          <h4>Обратная связь</h4>
+          <p>После каждого занятия пишу краткий отчёт: что прошли, как работал ребёнок, что закрепить дома.</p>
         </div>
       </div>
-      <div class="about-text about-text-backdrop reveal reveal-delay-1">
-        <p>Меня зовут Анастасия Викторовна Майер. Я преподаю математику и информатику больше 25 лет — в школе, в образовательных центрах и как частный репетитор. Информатику преподаю с 1999 года — больше 25 лет опыта. Владею Python, Pascal, основами робототехники. Веду системную подготовку к ОГЭ и ЕГЭ по обоим предметам. Живу в Ереване (Армения), работаю онлайн с русскоязычными учениками из России, Армении, Казахстана, Кыргызстана и других стран СНГ.</p>
-
-        <div class="about-label">Образование</div>
-        <p>Красноярский государственный педагогический университет им.&nbsp;В.П.&nbsp;Астафьева, факультет математики и информатики, специальность — учитель информатики и экономики. Преподаватель первой категории.</p>
-
-        <div class="about-label">Опыт работы</div>
-        <ul class="about-list">
-          <li>Учитель математики 3–9 классов в образовательном центре «Перспектива» (Ереван)</li>
-          <li>Учитель математики в Eureka School (Ереван)</li>
-          <li>13 лет учитель информатики и математики в общеобразовательной школе (Краснодарский край)</li>
-          <li>Ассистент кафедры «Методика преподавания информатики» в педагогическом университете</li>
-          <li>Тренер GPT для образовательной платформы Яндекс — разработка интерактивных заданий по математике и информатике</li>
-        </ul>
-
-        <div class="about-label">Подход</div>
-        <p>Я не заставляю зубрить формулы. Сначала разбираемся, почему это работает, — и тогда ребёнок запоминает надолго. В информатике делаю упор на практику: реальные задачи, написание кода, алгоритмическое мышление. Каждому ученику — свой темп и свой подход.</p>
-
-        <div class="about-label">Достижения</div>
-        <ul class="about-list">
-          <li>Призёр муниципального этапа краевого конкурса «Учитель года Кубани» (2015 и 2017)</li>
-          <li>Участник робототехнических фестивалей «РобоФест-Кубань» и «РобоФест-Сочи» — подготовка учеников к соревнованиям по робототехнике</li>
-          <li>Участник краевого образовательного форума «Инновационный поиск»</li>
-          <li>Сертификаты в области робототехнического образования и преподавания информатики</li>
-        </ul>
-
-        <div class="resume-buttons">
-          <a href="резюме_Майер_Анастасия_Викторовна_2025.pdf" target="_blank" class="resume-link">📄 Скачать резюме (PDF)</a>
-          <a href="/resume-1page" target="_blank" class="resume-link">🌐 Резюме онлайн</a>
+      <div class="card parent-card reveal reveal-delay-2">
+        <div class="parent-icon"><span>&#128221;</span></div>
+        <div>
+          <h4>Домашние задания</h4>
+          <p>Задаю ровно столько, сколько ребёнок может выполнить самостоятельно. Не нужно сидеть рядом и «помогать».</p>
         </div>
       </div>
+      <div class="card parent-card reveal reveal-delay-3">
+        <div class="parent-icon"><span>&#128200;</span></div>
+        <div>
+          <h4>Прогресс</h4>
+          <p>Раз в месяц провожу мини-тестирование и показываю, где мы были и где сейчас.</p>
+        </div>
+      </div>
+      <div class="card parent-card reveal reveal-delay-4">
+        <div class="parent-icon"><span>&#128172;</span></div>
+        <div>
+          <h4>Связь</h4>
+          <p>Можете написать мне в мессенджер в любое время. Отвечаю в течение дня.</p>
+        </div>
+      </div>
+    </div>
+    <div class="card family-card reveal">
+      <h3>Личный кабинет для вашей семьи</h3>
+      <p>Чтобы ничего не терялось в переписке, занятия я веду в <a href="https://tutorframe.net/ru/">TutorFrame</a>. Для меня это расписание, журнал и домашние задания в одном месте, а для вас <a href="https://tutorframe.net/ru/features/parent-portal/">кабинет родителя</a>. Приглашение пришлю на почту, устанавливать ничего не нужно: всё открывается в браузере. Там вы увидите:</p>
+      <ul>
+        <li>когда следующее занятие, уже в вашем часовом поясе</li>
+        <li>что задано и что ребёнок сдал</li>
+        <li>мои отчёты: что прошли и над чем ещё работаем</li>
+        <li>проведённые занятия и оплаты, чтобы не считать их вручную</li>
+      </ul>
+      <p>Ребёнку постарше открою свой вход: он сдаёт там домашние работы и читает мои комментарии. Доступ настраиваю для каждого отдельно. Бабушка, например, может видеть расписание, но не суммы. Для родителей и учеников кабинет бесплатный.</p>
     </div>
   </div>
 </section>
@@ -3115,263 +3489,6 @@ body::before {
   </div>
 </div>
 
-<!-- ==================== КАК ПРОХОДЯТ ЗАНЯТИЯ ==================== -->
-<section class="section section--white section-bg section-bg--steps" id="steps">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Процесс</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Как проходят занятия</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Три простых шага от знакомства до результата</p></div>
-    <div class="steps-container">
-      <div class="card step-card reveal reveal-delay-1">
-        <div class="step-number">1</div>
-        <h3>Знакомство и диагностика</h3>
-        <p>На первом занятии определяю уровень подготовки ребёнка: что знает твёрдо, где пробелы, что вызывает трудности. Это бесплатно и ни к чему не обязывает.</p>
-      </div>
-      <div class="card step-card reveal reveal-delay-2">
-        <div class="step-number">2</div>
-        <h3>Индивидуальный план</h3>
-        <p>Составляю программу под конкретного ученика: по его учебнику, с учётом его целей — подтянуть оценки, подготовиться к ВПР, сдать ОГЭ.</p>
-      </div>
-      <div class="card step-card reveal reveal-delay-3">
-        <div class="step-number">3</div>
-        <h3>Занятия, домашка, контроль</h3>
-        <p>Регулярные уроки с разбором ошибок. Даю домашние задания для закрепления. Отслеживаю прогресс и корректирую план по ходу обучения.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== МЕТОДИКА ==================== -->
-<section class="section section--gray section-bg section-bg--method" id="method">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Подход</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Методика</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Проверенный подход, основанный на понимании, а не зубрёжке</p></div>
-    <div class="methods-grid">
-      <div class="card method-card reveal reveal-delay-1">
-        <div class="method-icon"><span>&#128269;</span></div>
-        <div>
-          <h4>Диагностика на старте</h4>
-          <p>Определяю точный уровень, нахожу пробелы</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-2">
-        <div class="method-icon"><span>&#128221;</span></div>
-        <div>
-          <h4>Индивидуальная программа</h4>
-          <p>Не шаблон, а план под конкретного ребёнка</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-3">
-        <div class="method-icon"><span>&#128161;</span></div>
-        <div>
-          <h4>Понимание, не зубрёжка</h4>
-          <p>Объясняю логику, а не заставляю запоминать</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-4">
-        <div class="method-icon"><span>&#129504;</span></div>
-        <div>
-          <h4>Развитие критического мышления</h4>
-          <p>Учу анализировать условие, выдвигать гипотезы и обосновывать решение, а не просто угадывать ответ</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-5">
-        <div class="method-icon"><span>&#9989;</span></div>
-        <div>
-          <h4>Регулярные мини-проверки</h4>
-          <p>Короткие тесты, чтобы видеть, что усвоено</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-6">
-        <div class="method-icon"><span>&#128200;</span></div>
-        <div>
-          <h4>Разбор ошибок</h4>
-          <p>Каждая ошибка становится точкой роста</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-7">
-        <div class="method-icon"><span>&#128218;</span></div>
-        <div>
-          <h4>Работа по школьным УМК</h4>
-          <p>Петерсон, Виленкин, Макарычев, Атанасян — ребёнок глубже понимает свою программу</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-8">
-        <div class="method-icon"><span>&#129513;</span></div>
-        <div>
-          <h4>Системно-деятельностный подход</h4>
-          <p>Ребёнок не получает готовое правило, а открывает его через вопросы, задачи и практическую работу</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-9">
-        <div class="method-icon"><span>&#129302;</span></div>
-        <div>
-          <h4>Современные технологии</h4>
-          <p>Использую интерактивные инструменты, онлайн-тренажёры и практические задачи. Опыт разработки образовательного контента для Яндекса.</p>
-        </div>
-      </div>
-      <div class="card method-card reveal reveal-delay-10">
-        <div class="method-icon"><span>&#128161;</span></div>
-        <div>
-          <h4>Практика с первого урока</h4>
-          <p>В информатике теория без практики бесполезна. С первого занятия ученик пишет код, запускает программы, видит результат. Разбираем задачи от простых к сложным — каждый шаг понятен.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== ПРОГРАММЫ ОБУЧЕНИЯ ==================== -->
-<section class="section section--white section-bg section-bg--programs" id="programs">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Программы</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Программы обучения</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Выберите направление — программа адаптируется под уровень и цели каждого ученика</p></div>
-    <div class="programs-list">
-      <div class="program-item reveal reveal-delay-1">
-        <button class="program-question" aria-expanded="false">
-          <span>Математика 1–4 класс</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Счёт, таблица умножения, задачи</li>
-              <li>Работа по УМК «Школа России» и Петерсон</li>
-              <li>Развитие логического мышления</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-2">
-        <button class="program-question" aria-expanded="false">
-          <span>Математика 5–6 класс: ликвидация пробелов</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Натуральные числа и действия с ними</li>
-              <li>Дроби: обыкновенные и десятичные</li>
-              <li>Проценты и пропорции</li>
-              <li>Основы геометрии: фигуры, площади, объёмы</li>
-              <li>Текстовые задачи и логика</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-3">
-        <button class="program-question" aria-expanded="false">
-          <span>Математика 7–9 класс: подготовка к ОГЭ</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Алгебра: уравнения, неравенства, функции</li>
-              <li>Геометрия: треугольники, окружности, доказательства</li>
-              <li>Разбор всех типов заданий ОГЭ</li>
-              <li>Пробные экзамены с разбором ошибок</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-4">
-        <button class="program-question" aria-expanded="false">
-          <span>Информатика: Python с нуля</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Переменные, типы данных, ввод/вывод</li>
-              <li>Условия и циклы</li>
-              <li>Списки, строки, функции</li>
-              <li>Работа с файлами</li>
-              <li>Алгоритмы и задачи ОГЭ/ЕГЭ</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-5">
-        <button class="program-question" aria-expanded="false">
-          <span>Информатика: Pascal</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Основы синтаксиса</li>
-              <li>Структурное программирование</li>
-              <li>Массивы и строки</li>
-              <li>Подготовка к экзаменационным задачам</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-6">
-        <button class="program-question" aria-expanded="false">
-          <span>Информатика: подготовка к ОГЭ (9 класс)</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Информация и информационные процессы</li>
-              <li>Системы счисления</li>
-              <li>Логические выражения и таблицы истинности</li>
-              <li>Алгоритмы и исполнители</li>
-              <li>Электронные таблицы</li>
-              <li>Базы данных</li>
-              <li>Программирование на Python/Pascal</li>
-              <li>Разбор всех 16 заданий ОГЭ по информатике</li>
-              <li>Пробные экзамены с детальным разбором</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="program-item reveal reveal-delay-7">
-        <button class="program-question" aria-expanded="false">
-          <span>Информатика: подготовка к ЕГЭ (10–11 класс)</span>
-          <svg class="program-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-        </button>
-        <div class="program-answer">
-          <div class="program-answer-inner">
-            <ul>
-              <li>Системы счисления и кодирование информации</li>
-              <li>Логика и логические выражения</li>
-              <li>Алгоритмизация и программирование (Python)</li>
-              <li>Рекурсия и динамическое программирование</li>
-              <li>Теория игр (задания на выигрышную стратегию)</li>
-              <li>Обработка числовых последовательностей</li>
-              <li>Работа с файлами и строками</li>
-              <li>Разбор всех 27 заданий по кодификатору ФИПИ</li>
-              <li>Стратегия распределения времени на экзамене</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-    <p class="programs-note reveal">Программа адаптируется под уровень и цели каждого ученика.</p>
-  </div>
-</section>
-
-<!-- ==================== ФОРМАТ ЗАНЯТИЙ ==================== -->
-<section class="section section--gray section-bg section-bg--format" id="format">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Формат</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Формат занятий</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Подробности обсудим на пробном уроке</p></div>
-    <div class="card format-placeholder reveal">
-      <span class="placeholder-emoji">&#128187;</span>
-      <h3>Онлайн, один на один</h3>
-      <p>Занятия проходят онлайн и индивидуально. Нужен компьютер или планшет с камерой, микрофоном и стабильным интернетом, для информатики — компьютер с клавиатурой. Длительность, расписание и платформу подберём на бесплатном пробном уроке.</p>
-      <a href="#contact-form" class="btn-primary" style="font-size: 0.95rem; padding: 14px 28px;">Узнать подробности</a>
-    </div>
-  </div>
-</section>
-
 <!-- ==================== ВИДЫ ЗАНЯТИЙ ==================== -->
 <section class="section section--white section-bg section-bg--types" id="types">
   <div class="container">
@@ -3439,6 +3556,21 @@ body::before {
         <h3>Помощь с домашними заданиями</h3>
         <p>Разбор сложных задач, объяснение непонятных тем, помощь с текущей школьной программой</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ФОРМАТ ЗАНЯТИЙ ==================== -->
+<section class="section section--gray section-bg section-bg--format" id="format">
+  <div class="container">
+    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Формат</p></div>
+    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Формат занятий</h2></div>
+    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Подробности обсудим на пробном уроке</p></div>
+    <div class="card format-placeholder reveal">
+      <span class="placeholder-emoji">&#128187;</span>
+      <h3>Онлайн, один на один</h3>
+      <p>Занятия проходят онлайн и индивидуально. Нужен компьютер или планшет с камерой, микрофоном и стабильным интернетом, для информатики — компьютер с клавиатурой. Длительность, расписание и платформу подберём на бесплатном пробном уроке.</p>
+      <a href="#contact-form" class="btn-primary" style="font-size: 0.95rem; padding: 14px 28px;">Узнать подробности</a>
     </div>
   </div>
 </section>
@@ -3515,134 +3647,6 @@ body::before {
         <h3>Честная оценка</h3>
         <p>Я не обещаю чудес. Но при систематических занятиях результат будет. Если вижу, что не смогу помочь — скажу сразу.</p>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== ОТЗЫВЫ ==================== -->
-<section id="reviews" class="section section--gray section-bg section-bg--reviews">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">ОТЗЫВЫ</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Что говорят родители и ученики</h2></div>
-  </div>
-
-  <div class="reviews-carousel-wrapper">
-    <button class="reviews-arrow reviews-arrow--left" aria-label="Предыдущий отзыв">
-      <svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"></polyline></svg>
-    </button>
-
-    <div class="reviews-carousel">
-      <div class="reviews-empty" id="reviewsEmpty">Загрузка отзывов...</div>
-    </div>
-
-    <button class="reviews-arrow reviews-arrow--right" aria-label="Следующий отзыв">
-      <svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"></polyline></svg>
-    </button>
-  </div>
-
-  <div class="container">
-    <div class="review-submit-toggle">
-      <button class="review-submit-btn" id="reviewToggleBtn" aria-expanded="false">
-        <span>Оставить отзыв</span>
-        <svg viewBox="0 0 24 24" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-      </button>
-    </div>
-
-    <div class="review-form-collapse" id="reviewFormCollapse">
-      <div class="review-form-wrapper">
-        <form id="reviewForm">
-          <div class="review-form-group">
-            <label for="reviewName">Ваше имя</label>
-            <input type="text" id="reviewName" placeholder="Как к вам обращаться?" required>
-          </div>
-          <div class="review-form-group">
-            <label for="reviewWho">Кто вы</label>
-            <select id="reviewWho">
-              <option value="родитель">Родитель</option>
-              <option value="ученик">Ученик</option>
-            </select>
-          </div>
-          <div class="review-form-group">
-            <label for="reviewGrade">Класс</label>
-            <input type="text" id="reviewGrade" placeholder="Например: 7 класс">
-          </div>
-          <div class="review-form-group">
-            <label for="reviewCity">Город</label>
-            <input type="text" id="reviewCity" placeholder="Например: Москва">
-          </div>
-          <div class="review-form-group">
-            <label>Оценка</label>
-            <div class="star-rating-input">
-              <input type="radio" id="star5" name="rating" value="5" checked><label for="star5">&#9733;</label>
-              <input type="radio" id="star4" name="rating" value="4"><label for="star4">&#9733;</label>
-              <input type="radio" id="star3" name="rating" value="3"><label for="star3">&#9733;</label>
-              <input type="radio" id="star2" name="rating" value="2"><label for="star2">&#9733;</label>
-              <input type="radio" id="star1" name="rating" value="1"><label for="star1">&#9733;</label>
-            </div>
-          </div>
-          <div class="review-form-group">
-            <label for="reviewText">Ваш отзыв</label>
-            <textarea id="reviewText" rows="4" placeholder="Расскажите о вашем опыте..." required></textarea>
-          </div>
-          <div class="review-form-buttons">
-            <button type="submit" class="review-form-submit" id="reviewSubmitBtn">Отправить отзыв</button>
-            <button type="reset" class="review-form-reset">Очистить</button>
-          </div>
-        </form>
-        <div class="review-form-success" id="reviewFormSuccess" style="display:none;">
-          Спасибо за ваш отзыв!<br>Он появится на сайте после проверки.
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ==================== РОДИТЕЛЯМ ==================== -->
-<section class="section section--gray section-bg section-bg--parents" id="parents">
-  <div class="container">
-    <div class="section-heading-glass-wrap"><p class="section-eyebrow reveal section-heading-glass">Для родителей</p></div>
-    <div class="section-heading-glass-wrap"><h2 class="section-heading reveal section-heading-glass">Родителям</h2></div>
-    <div class="section-heading-glass-wrap"><p class="section-subheading reveal section-heading-glass">Как я работаю с вами и вашим ребёнком</p></div>
-    <div class="parents-grid">
-      <div class="card parent-card reveal reveal-delay-1">
-        <div class="parent-icon"><span>&#128203;</span></div>
-        <div>
-          <h4>Обратная связь</h4>
-          <p>После каждого занятия пишу краткий отчёт: что прошли, как работал ребёнок, что закрепить дома.</p>
-        </div>
-      </div>
-      <div class="card parent-card reveal reveal-delay-2">
-        <div class="parent-icon"><span>&#128221;</span></div>
-        <div>
-          <h4>Домашние задания</h4>
-          <p>Задаю ровно столько, сколько ребёнок может выполнить самостоятельно. Не нужно сидеть рядом и «помогать».</p>
-        </div>
-      </div>
-      <div class="card parent-card reveal reveal-delay-3">
-        <div class="parent-icon"><span>&#128200;</span></div>
-        <div>
-          <h4>Прогресс</h4>
-          <p>Раз в месяц провожу мини-тестирование и показываю, где мы были и где сейчас.</p>
-        </div>
-      </div>
-      <div class="card parent-card reveal reveal-delay-4">
-        <div class="parent-icon"><span>&#128172;</span></div>
-        <div>
-          <h4>Связь</h4>
-          <p>Можете написать мне в мессенджер в любое время. Отвечаю в течение дня.</p>
-        </div>
-      </div>
-    </div>
-    <div class="card family-card reveal">
-      <h3>Личный кабинет для вашей семьи</h3>
-      <p>Чтобы ничего не терялось в переписке, занятия я веду в <a href="https://tutorframe.net/ru/">TutorFrame</a>. Для меня это расписание, журнал и домашние задания в одном месте, а для вас <a href="https://tutorframe.net/ru/features/parent-portal/">кабинет родителя</a>. Приглашение пришлю на почту, устанавливать ничего не нужно: всё открывается в браузере. Там вы увидите:</p>
-      <ul>
-        <li>когда следующее занятие, уже в вашем часовом поясе</li>
-        <li>что задано и что ребёнок сдал</li>
-        <li>мои отчёты: что прошли и над чем ещё работаем</li>
-        <li>проведённые занятия и оплаты, чтобы не считать их вручную</li>
-      </ul>
-      <p>Ребёнку постарше открою свой вход: он сдаёт там домашние работы и читает мои комментарии. Доступ настраиваю для каждого отдельно. Бабушка, например, может видеть расписание, но не суммы. Для родителей и учеников кабинет бесплатный.</p>
     </div>
   </div>
 </section>
